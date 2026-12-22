@@ -222,7 +222,7 @@ document.querySelectorAll('[data-send]').forEach(function(btn){
   setTimeout(function(){inp.focus()},300);
  }
 });
-function finish(t,p){document.querySelectorAll('.pane').forEach(function(x){x.classList.remove('on')});document.getElementById('doneT').textContent=t;document.getElementById('doneP').textContent=p;document.getElementById('done').classList.add('on')}
+function finish(t,p){document.querySelectorAll('.pane').forEach(function(x){x.classList.remove('on')});document.getElementById('doneT').textContent=t;document.getElementById('doneP').textContent=p;document.getElementById('done').classList.add('on');setTimeout(function(){location.href='bytepooz-account.html'},1300)}
 </script>
 </body>
 </html>
